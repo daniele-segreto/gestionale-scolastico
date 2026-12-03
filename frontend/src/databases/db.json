@@ -1,0 +1,182 @@
+{
+    "studenti": [
+        {
+            "id": "S0241",
+            "nome": "Bianchi Sofia",
+            "classe": "3B",
+            "mediaVoti": 8.2,
+            "presenze": "95%",
+            "stato": "Attivo",
+            "email": "sofia.bianchi@scuola.edu.it"
+        },
+        {
+            "id": "S0189",
+            "nome": "Ferrari Alessandro",
+            "classe": "5A",
+            "mediaVoti": 7.5,
+            "presenze": "91%",
+            "stato": "Attivo",
+            "email": "alessandro.ferrari@scuola.edu.it"
+        },
+        {
+            "id": "S0304",
+            "nome": "Gallo Matteo",
+            "classe": "2C",
+            "mediaVoti": 5.8,
+            "presenze": "84%",
+            "stato": "In Osservazione",
+            "email": "matteo.gallo@scuola.edu.it"
+        },
+        {
+            "id": "S0112",
+            "nome": "Ricci Chiara",
+            "classe": "1A",
+            "mediaVoti": 9.1,
+            "presenze": "98%",
+            "stato": "Attivo",
+            "email": "chiara.ricci@scuola.edu.it"
+        }
+    ],
+    "docenti": [
+        {
+            "id": "T012",
+            "docente": "Verdi Giuseppe",
+            "materiaPrincipale": "Matematica",
+            "classiAssegnate": "3B, 4A, 5B",
+            "oreSettimanali": 18,
+            "stato": "Attivo"
+        },
+        {
+            "id": "T045",
+            "docente": "Russo Maria",
+            "materiaPrincipale": "Italiano",
+            "classiAssegnate": "1A, 2C",
+            "oreSettimanali": 16,
+            "stato": "Attivo"
+        },
+        {
+            "id": "T089",
+            "docente": "Bruno Francesca",
+            "materiaPrincipale": "Inglese",
+            "classiAssegnate": "1A, 4A, 5B",
+            "oreSettimanali": 18,
+            "stato": "In Congedo"
+        }
+    ],
+    "corsi": [
+        {
+            "id": "C010",
+            "materia": "Informatica",
+            "classiAssociate": "1A, 2A, 3B, 4B",
+            "docenteResponsabile": "Prof. Daniele Segreto",
+            "oreSettimanali": "16 Ore",
+            "stato": "Attivo"
+        },
+        {
+            "id": "C001",
+            "materia": "Matematica",
+            "classiAssociate": "1A, 2B, 3B, 4A, 5A",
+            "docenteResponsabile": "Prof.ssa M. Rossi",
+            "oreSettimanali": "22 Ore",
+            "stato": "Attivo"
+        },
+        {
+            "id": "C003",
+            "materia": "Italiano",
+            "classiAssociate": "1A, 2A, 2C",
+            "docenteResponsabile": "Prof.ssa G. Valenziano",
+            "oreSettimanali": "18 Ore",
+            "stato": "Attivo"
+        }
+    ],
+    "lezioni": [
+        {
+            "id": "L001",
+            "data": "26/11/2026",
+            "materia": "Matematica",
+            "classe": "3B",
+            "argomento": "Equazioni II Grado",
+            "presenze": "32 Presenti",
+            "giorno": "Lunedì",
+            "fasciaOraria": "08:00 - 09:00",
+            "aula": "Aula 4"
+        },
+        {
+            "id": "L002",
+            "data": "26/11/2026",
+            "materia": "Italiano",
+            "classe": "1A",
+            "argomento": "Promessi Sposi Ch. VI",
+            "presenze": "25 Presenti",
+            "giorno": "Lunedì",
+            "fasciaOraria": "09:00 - 10:00",
+            "aula": "Aula 1"
+        }
+    ],
+    "valutazioni": [
+        {
+            "id": "#101",
+            "studente": "Rossi Mario",
+            "classe": "3B",
+            "materia": "Matematica",
+            "proveScritte": "6.5, 7.0, 6.0",
+            "proveOrali": "7.0, 6.5",
+            "media": 6.6,
+            "esitoPagella": "Promosso"
+        },
+        {
+            "id": "#103",
+            "studente": "Esposito Salvatore",
+            "classe": "3B",
+            "materia": "Matematica",
+            "proveScritte": "5.0, 5.5, 4.5",
+            "proveOrali": "6.0, 5.5",
+            "media": 5.3,
+            "esitoPagella": "Con Debito"
+        }
+    ],
+    "comunicazioni": [
+        {
+            "id": "COM01",
+            "data": "26/11/2026",
+            "tipologia": "Circolare",
+            "destinatari": "Tutte le Classi",
+            "oggetto": "Convocazione Collegio Docenti straordinario",
+            "stato": "Letto"
+        },
+        {
+            "id": "COM02",
+            "data": "25/11/2026",
+            "tipologia": "Circolare",
+            "destinatari": "3B, 3C",
+            "oggetto": "Autorizzazione uscita didattica Palermo",
+            "stato": "Da Leggere"
+        }
+    ],
+    "ticketSupporto": [
+        {
+            "id": "T-043",
+            "oggetto": "Errore inserimento voti classe 3B",
+            "data": "26/11/2026",
+            "priorita": "Alta",
+            "stato": "In Lavorazione"
+        },
+        {
+            "id": "T-042",
+            "oggetto": "Richiesta abilitazione registro elettronico",
+            "data": "24/11/2026",
+            "priorita": "Media",
+            "stato": "Aperto"
+        }
+    ],
+    "impostazioni": {
+        "nomeScuola": "Istituto Superiore Alessandro Volta",
+        "codiceMeccanografico": "RMIS08400L",
+        "emailContatto": "info@volta.edu.it",
+        "telefono": "+39 06 1234567",
+        "iscrizioniOnline": true,
+        "registroElettronico": true,
+        "notificheSms": false,
+        "doppiaAutenticazione": true
+    }
+}

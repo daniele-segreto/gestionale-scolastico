@@ -1,10 +1,4 @@
-import {
-    createContext,
-    useCallback,
-    useContext,
-    useEffect,
-    useState,
-} from "react";
+import { useCallback, useEffect, useState } from "react";
 import {
     aggiornaElemento,
     aggiornaImpostazioni,
@@ -12,8 +6,7 @@ import {
     eliminaElemento,
     fetchDatiGestionale,
 } from "../services/scuolaService";
-
-const GestionaleContext = createContext(null);
+import { GestionaleContext } from "./useGestionale";
 
 const STATO_INIZIALE = {
     studenti: [],
@@ -28,11 +21,11 @@ const STATO_INIZIALE = {
 
 export function GestionaleProvider({ children }) {
     const [dati, setDati] = useState(STATO_INIZIALE);
-    // Stati UI richiesti: caricamento, errore e controllo lista/risultato vuoto
+    // Stati UI condivisi: caricamento, errore e controllo lista/risultato vuoto
     const [loading, setLoading] = useState(true);
     const [error, setError] = useState(null);
 
-    // Carica tutti i dati dal backend/json-server
+    // Carica tutti i dati dal backend o da json-server (usato anche per ricaricamenti manuali)
     const caricaDati = useCallback(async () => {
         setLoading(true);
         setError(null);
@@ -50,11 +43,35 @@ export function GestionaleProvider({ children }) {
         }
     }, []);
 
+    // Caricamento iniziale al montaggio del provider senza setState sincrono diretto nel corpo dell'effetto
     useEffect(() => {
-        caricaDati();
-    }, [caricaDati]);
+        let attivo = true;
 
-    // Helper esplicito per verificare se una collezione è vuota
+        fetchDatiGestionale()
+            .then((risultato) => {
+                if (!attivo) return;
+                setDati(risultato);
+                setError(null);
+            })
+            .catch((err) => {
+                if (!attivo) return;
+                setError(
+                    err?.message ||
+                    "Impossibile caricare i dati del gestionale. Verifichi che il server sia attivo.",
+                );
+            })
+            .finally(() => {
+                if (attivo) {
+                    setLoading(false);
+                }
+            });
+
+        return () => {
+            attivo = false;
+        };
+    }, []);
+
+    // Verifica in modo esplicito se una collezione è vuota
     const isRisorsaVuota = useCallback(
         (nomeRisorsa) => {
             const collezione = dati[nomeRisorsa];
@@ -154,15 +171,4 @@ export function GestionaleProvider({ children }) {
             {children}
         </GestionaleContext.Provider>
     );
-}
-
-// Hook personalizzato per accedere facilmente al contesto del gestionale
-export function useGestionale() {
-    const context = useContext(GestionaleContext);
-    if (!context) {
-        throw new Error(
-            "useGestionale deve essere utilizzato all’interno di GestionaleProvider",
-        );
-    }
-    return context;
 }

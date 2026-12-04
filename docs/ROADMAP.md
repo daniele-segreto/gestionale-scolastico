@@ -39,7 +39,7 @@ Piano operativo incrementale (step by step, commit dopo commit) per lo sviluppo 
     - Creazione di `frontend/src/pages/Pagina404.jsx` con HTML semantico e meta/titolo dinamico.
     - _Commit:_ `feat(frontend): aggiunge contesto autenticazione demo, rotta protetta e pagina 404`
 
-6. [ ] **Step 6 — Layout Condiviso (`src/layouts/`) e Componenti UI Comuni (`src/components/`)**
+6. [x] **Step 6 — Layout Condiviso (`src/layouts/`) e Componenti UI Comuni (`src/components/`)**
     - Creazione di `frontend/src/layouts/LayoutGestionale.jsx` (struttura semantica con `<aside>`, `<header>`, `<main>`, `<footer>`).
     - Creazione di `frontend/src/components/BarraLaterale.jsx` (logo `SS` e voci di navigazione con `NavLink`).
     - Creazione di `frontend/src/components/BarraSuperiore.jsx` (barra `Search` globale, nome docente loggato, icone notifiche/impostazioni/profilo).

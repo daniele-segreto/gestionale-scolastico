@@ -27,7 +27,7 @@ Piano operativo incrementale (step by step, commit dopo commit) per lo sviluppo 
 
 ## Fase 2 — Stili Base, Autenticazione e Layout Condiviso
 
-4. [ ] **Step 4 — Configurazione Bootstrap 5, stili essenziali e cartelle `src/`**
+4. [x] **Step 4 — Configurazione Bootstrap 5, stili essenziali e cartelle `src/`**
     - Importazione del CSS e del JS di Bootstrap 5 in `frontend/src/main.jsx`.
     - Pulizia dei file template (`frontend/src/index.css` e `frontend/src/App.css`) e definizione delle variabili cromatiche coerenti con i mockup (sidebar `#132238`, sfondo `#F4F6F9`, accenti `#2563EB`).
     - Predisposizione delle cartelle `auth/`, `layouts/`, `components/` e `pages/` in `frontend/src/`.

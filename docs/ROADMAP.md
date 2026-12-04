@@ -33,7 +33,7 @@ Piano operativo incrementale (step by step, commit dopo commit) per lo sviluppo 
     - Predisposizione delle cartelle `auth/`, `layouts/`, `components/` e `pages/` in `frontend/src/`.
     - _Commit:_ `chore(frontend): configura Bootstrap 5, stili base e struttura cartelle src`
 
-5. [ ] **Step 5 — Modulo Autenticazione Demo (`src/auth/`) e Pagina 404**
+5. [x] **Step 5 — Modulo Autenticazione Demo (`src/auth/`) e Pagina 404**
     - Creazione di `frontend/src/auth/AuthContext.jsx` e `frontend/src/auth/useAuth.js` (profilo docente attivo, login/logout simulato, gestione ruoli).
     - Creazione di `frontend/src/auth/RottaProtetta.jsx` per proteggere le aree riservate.
     - Creazione di `frontend/src/pages/Pagina404.jsx` con HTML semantico e meta/titolo dinamico.

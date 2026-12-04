@@ -1,5 +1,40 @@
-/* Stili dedicati al layout del Gestionale Scolastico (da integrare con Bootstrap 5) */
+/* Stili dedicati al layout del Gestionale Scolastico (integrati con Bootstrap 5) */
 .scuola-app-wrapper {
   min-height: 100vh;
   background-color: var(--scuola-bg-app);
+}
+
+.scuola-sidebar {
+  width: var(--scuola-sidebar-width);
+  min-width: var(--scuola-sidebar-width);
+  background-color: var(--scuola-sidebar-bg);
+  min-height: 100vh;
+}
+
+.scuola-main-column {
+  min-width: 0;
+  background-color: var(--scuola-bg-app);
+}
+
+@media (max-width: 991.98px) {
+  .scuola-sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    z-index: 1045;
+    transform: translateX(-100%);
+    transition: transform 0.2s ease-in-out;
+  }
+
+  .scuola-sidebar.is-open {
+    transform: translateX(0);
+  }
+
+  .scuola-sidebar-backdrop {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(15, 23, 42, 0.45);
+    z-index: 1040;
+  }
 }

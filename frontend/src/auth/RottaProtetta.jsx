@@ -1,8 +1,11 @@
 import { useAuth } from "./useAuth";
 
+// Componente che protegge le rotte riservate verificando sessione demo ed eventuale ruolo
 export function RottaProtetta({ children, ruoliConsentiti = [] }) {
-    const { utente, isAutenticato, accediDemo } = useAuth();
+    // Estraiamo anche impostaRuolo per consentire il cambio ruolo rapido nella modalità demo
+    const { utente, isAutenticato, accediDemo, impostaRuolo } = useAuth();
 
+    // Caso 1: sessione demo disconnessa
     if (!isAutenticato) {
         return (
             <section
@@ -38,6 +41,7 @@ export function RottaProtetta({ children, ruoliConsentiti = [] }) {
         );
     }
 
+    // Caso 2: utente autenticato ma privo di uno dei ruoli richiesti dalla rotta
     if (
         Array.isArray(ruoliConsentiti) &&
         ruoliConsentiti.length > 0 &&
@@ -71,5 +75,6 @@ export function RottaProtetta({ children, ruoliConsentiti = [] }) {
         );
     }
 
+    // Caso 3: accesso autorizzato
     return children;
 }

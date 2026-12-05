@@ -82,7 +82,7 @@ Piano operativo incrementale (step by step, commit dopo commit) per lo sviluppo 
 
 ## Fase 4 — Rifinitura Finale, Accessibilità e Documentazione
 
-13. [ ] **Step 13 — Accessibilità, Responsive Mobile, Verifica Build e Allineamento `docs/`**
+13. [x] **Step 13 — Accessibilità, Responsive Mobile, Verifica Build e Allineamento `docs/`**
     - Controllo semantico HTML5, gerarchia titoli, attributi `aria-*`, label associate agli input e contrasti visivi.
     - Verifica reattività su dispositivi mobili e tablet.
     - Esecuzione e verifica di `npm run lint` e `npm run build` senza errori o warning.

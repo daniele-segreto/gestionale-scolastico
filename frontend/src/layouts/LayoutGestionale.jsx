@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Outlet } from "react-router-dom";
 import { BarraLaterale } from "../components/BarraLaterale";
 import { BarraSuperiore } from "../components/BarraSuperiore";
@@ -6,6 +6,19 @@ import { BarraSuperiore } from "../components/BarraSuperiore";
 // Layout condiviso del gestionale con struttura semantica HTML5
 export function LayoutGestionale({ children }) {
     const [menuMobileAperto, setMenuMobileAperto] = useState(false);
+
+    useEffect(() => {
+        if (!menuMobileAperto) return;
+
+        const gestisciTastoEsc = (event) => {
+            if (event.key === "Escape") {
+                setMenuMobileAperto(false);
+            }
+        };
+
+        window.addEventListener("keydown", gestisciTastoEsc);
+        return () => window.removeEventListener("keydown", gestisciTastoEsc);
+    }, [menuMobileAperto]);
 
     return (
         <div className="scuola-app-wrapper d-flex">

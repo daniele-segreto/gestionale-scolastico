@@ -63,7 +63,7 @@ Piano operativo incrementale (step by step, commit dopo commit) per lo sviluppo 
     - Implementazione di `frontend/src/components/FormDocente.jsx` e `frontend/src/pages/Docenti.jsx` (ricerca, filtri Materia/Stato, tabella docenti, scheda dettaglio e CRUD completo).
     - _Commit:_ `feat(frontend): implementa pagina docenti con ricerca, filtri e CRUD`
 
-10. [ ] **Step 10 — Pagine `CorsiMaterie.jsx` e `CalendarioOrari.jsx`**
+10. [x] **Step 10 — Pagine `CorsiMaterie.jsx` e `CalendarioOrari.jsx`**
     - Implementazione di `frontend/src/pages/CorsiMaterie.jsx` (filtri, ricerca, tabella materie, ore settimanali e docenti responsabili con CRUD).
     - Implementazione di `frontend/src/pages/CalendarioOrari.jsx` (programmazione settimanale delle lezioni, filtri Classe/Aula e inserimento nuova lezione).
     - _Commit:_ `feat(frontend): implementa pagine Corsi e Materie e Calendario Orari`

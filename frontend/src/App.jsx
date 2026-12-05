@@ -10,6 +10,7 @@ import { RottaProtetta } from "./auth/RottaProtetta";
 import { IntestazionePagina } from "./components/IntestazionePagina";
 import { GestionaleProvider } from "./context/GestionaleContext";
 import { LayoutGestionale } from "./layouts/LayoutGestionale";
+import CorsiMaterie from "./pages/CorsiMaterie";
 import Dashboard from "./pages/Dashboard";
 import Docenti from "./pages/Docenti";
 import Pagina404 from "./pages/Pagina404";
@@ -53,17 +54,8 @@ export function App() {
 
               <Route path="studenti" element={<Studenti />} />
               <Route path="docenti" element={<Docenti />} />
+              <Route path="corsi-materie" element={<CorsiMaterie />} />
 
-              <Route
-                path="corsi-materie"
-                element={
-                  <SezioneInArrivo
-                    titolo="Corsi e Materie"
-                    descrizione="Piano di studi, materie attive, ore settimanali e docenti responsabili"
-                    percorso="/corsi-materie"
-                  />
-                }
-              />
               <Route
                 path="calendario-orari"
                 element={

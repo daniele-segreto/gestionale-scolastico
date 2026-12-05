@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 
 // Stato iniziale vuoto per la creazione di un nuovo record studente
 const VALORI_INIZIALI_VUOTI = {
@@ -17,6 +17,27 @@ function generaMatricolaSuggerita() {
     return `S0${numeroCasuale}`;
 }
 
+// Converte un record studente (o null per nuovo inserimento) nello stato del form
+function mappaStudenteInFormData(studente) {
+    if (!studente) {
+        return {
+            ...VALORI_INIZIALI_VUOTI,
+            id: generaMatricolaSuggerita(),
+        };
+    }
+
+    return {
+        id: studente.id || "",
+        nome: studente.nome || "",
+        classe: studente.classe || "3B",
+        email: studente.email || "",
+        mediaVoti:
+            studente.mediaVoti !== undefined ? String(studente.mediaVoti) : "7.0",
+        presenze: studente.presenze || "95%",
+        stato: studente.stato || "Attivo",
+    };
+}
+
 // Form riutilizzabile per aggiungere o modificare uno studente nell'anagrafica
 export function FormStudente({
     studenteIniziale = null,
@@ -25,32 +46,24 @@ export function FormStudente({
     inSalvataggio = false,
 }) {
     const isModifica = Boolean(studenteIniziale?.id);
+    const chiaveStudenteCorrente = studenteIniziale?.id
+        ? `edit-${studenteIniziale.id}`
+        : "nuovo";
 
-    const [formData, setFormData] = useState(VALORI_INIZIALI_VUOTI);
+    const [chiaveSincronizzata, setChiaveSincronizzata] = useState(
+        chiaveStudenteCorrente,
+    );
+    const [formData, setFormData] = useState(() =>
+        mappaStudenteInFormData(studenteIniziale),
+    );
     const [erroreValidazione, setErroreValidazione] = useState("");
 
-    useEffect(() => {
-        if (studenteIniziale) {
-            setFormData({
-                id: studenteIniziale.id || "",
-                nome: studenteIniziale.nome || "",
-                classe: studenteIniziale.classe || "3B",
-                email: studenteIniziale.email || "",
-                mediaVoti:
-                    studenteIniziale.mediaVoti !== undefined
-                        ? String(studenteIniziale.mediaVoti)
-                        : "7.0",
-                presenze: studenteIniziale.presenze || "95%",
-                stato: studenteIniziale.stato || "Attivo",
-            });
-        } else {
-            setFormData({
-                ...VALORI_INIZIALI_VUOTI,
-                id: generaMatricolaSuggerita(),
-            });
-        }
+    // Sincronizza il form durante il render quando cambia lo studente selezionato
+    if (chiaveSincronizzata !== chiaveStudenteCorrente) {
+        setChiaveSincronizzata(chiaveStudenteCorrente);
+        setFormData(mappaStudenteInFormData(studenteIniziale));
         setErroreValidazione("");
-    }, [studenteIniziale]);
+    }
 
     const gestisciCambioCampo = (e) => {
         const { name, value } = e.target;

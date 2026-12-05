@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import { FormStudente } from "../components/FormStudente";
 import { IntestazionePagina } from "../components/IntestazionePagina";
@@ -36,6 +36,8 @@ export default function Studenti() {
         rimuoviRecord,
     } = useGestionale();
 
+    const [queryUrlSincronizzata, setQueryUrlSincronizzata] =
+        useState(queryIniziale);
     const [testoRicerca, setTestoRicerca] = useState(queryIniziale);
     const [filtroClasse, setFiltroClasse] = useState("TUTTE");
     const [filtroStato, setFiltroStato] = useState("TUTTI");
@@ -48,10 +50,11 @@ export default function Studenti() {
     const [messaggioEsito, setMessaggioEsito] = useState("");
     const [erroreAzione, setErroreAzione] = useState("");
 
-    // Sincronizza il campo ricerca se l'utente arriva da una ricerca nella BarraSuperiore (?q=...)
-    useEffect(() => {
+    // Aggiorna il campo ricerca se cambia il parametro ?q= proveniente dalla BarraSuperiore
+    if (queryUrlSincronizzata !== queryIniziale) {
+        setQueryUrlSincronizzata(queryIniziale);
         setTestoRicerca(queryIniziale);
-    }, [queryIniziale]);
+    }
 
     // Elenco ordinato delle classi presenti in anagrafica per popolare il filtro
     const classiDisponibili = useMemo(() => {
@@ -117,7 +120,14 @@ export default function Studenti() {
 
         try {
             if (isModifica && studenteInModifica?.id) {
-                const { id: _idIgnorato, ...campiAggiornati } = payload;
+                const campiAggiornati = {
+                    nome: payload.nome,
+                    classe: payload.classe,
+                    email: payload.email,
+                    mediaVoti: payload.mediaVoti,
+                    presenze: payload.presenze,
+                    stato: payload.stato,
+                };
                 await modificaRecord(
                     "studenti",
                     studenteInModifica.id,
@@ -172,6 +182,7 @@ export default function Studenti() {
 
     const reimpostaFiltri = () => {
         setTestoRicerca("");
+        setQueryUrlSincronizzata("");
         setFiltroClasse("TUTTE");
         setFiltroStato("TUTTI");
         if (searchParams.has("q")) {

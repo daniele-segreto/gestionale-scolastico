@@ -55,7 +55,7 @@ Piano operativo incrementale (step by step, commit dopo commit) per lo sviluppo 
     - Implementazione di `frontend/src/pages/Dashboard.jsx` (4 schede KPI, andamento rendimento medio, prossime scadenze, registro lezioni recenti con filtri e modale _+ Nuova Iscrizione_).
     - _Commit:_ `feat(frontend): configura React Router e implementa pagina Dashboard`
 
-8. [ ] **Step 8 — Pagine `Studenti.jsx` e `Docenti.jsx` (CRUD completo)**
+8. [x] **Step 8 — Pagine `Studenti.jsx` e `Docenti.jsx` (CRUD completo)**
     - Implementazione di `frontend/src/pages/Studenti.jsx` (KPI studenti, ricerca, filtri Classe/Stato, tabella con badge stato, esportazione CSV e CRUD completo).
     - Implementazione di `frontend/src/pages/Docenti.jsx` (KPI docenti, ricerca, filtri Dipartimento/Stato, tabella docenti, esportazione CSV e CRUD completo).
     - _Commit:_ `feat(frontend): implementa gestione CRUD per pagine Studenti e Docenti`

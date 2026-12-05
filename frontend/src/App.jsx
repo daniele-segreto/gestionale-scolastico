@@ -10,6 +10,7 @@ import { RottaProtetta } from "./auth/RottaProtetta";
 import { IntestazionePagina } from "./components/IntestazionePagina";
 import { GestionaleProvider } from "./context/GestionaleContext";
 import { LayoutGestionale } from "./layouts/LayoutGestionale";
+import CalendarioOrari from "./pages/CalendarioOrari";
 import CorsiMaterie from "./pages/CorsiMaterie";
 import Dashboard from "./pages/Dashboard";
 import Docenti from "./pages/Docenti";
@@ -55,17 +56,8 @@ export function App() {
               <Route path="studenti" element={<Studenti />} />
               <Route path="docenti" element={<Docenti />} />
               <Route path="corsi-materie" element={<CorsiMaterie />} />
+              <Route path="calendario-orari" element={<CalendarioOrari />} />
 
-              <Route
-                path="calendario-orari"
-                element={
-                  <SezioneInArrivo
-                    titolo="Calendario Orari"
-                    descrizione="Programmazione settimanale delle lezioni, aule e presenze"
-                    percorso="/calendario-orari"
-                  />
-                }
-              />
               <Route
                 path="voti-pagelle"
                 element={

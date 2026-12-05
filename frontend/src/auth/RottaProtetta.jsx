@@ -17,8 +17,11 @@ export function RottaProtetta({ children, ruoliConsentiti = [] }) {
                     style={{ maxWidth: "460px", width: "100%" }}
                 >
                     <span
-                        className="badge rounded-pill text-bg-primary mx-auto mb-3 px-3 py-2"
-                        style={{ backgroundColor: "#2563EB" }}
+                        className="badge rounded-pill mx-auto mb-3 px-3 py-2"
+                        style={{
+                            backgroundColor: "var(--scuola-primary)",
+                            color: "#fff",
+                        }}
                     >
                         Sessione Demo
                     </span>

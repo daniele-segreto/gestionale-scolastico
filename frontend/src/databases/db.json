@@ -61,6 +61,14 @@
       "classiAssegnate": "1A, 4A, 5B",
       "oreSettimanali": 18,
       "stato": "In Congedo"
+    },
+    {
+      "id": "OQq2H6Hsn48",
+      "docente": "Segreto Danuele",
+      "materiaPrincipale": "Informatica",
+      "classiAssegnate": "3B, 4B, 7X",
+      "oreSettimanali": 36,
+      "stato": "In Congedo"
     }
   ],
   "corsi": [
@@ -111,6 +119,39 @@
       "giorno": "Lunedì",
       "fasciaOraria": "09:00 - 10:00",
       "aula": "Aula 1"
+    },
+    {
+      "id": "1apwMb1_Ddk",
+      "data": "09/12/2026",
+      "giorno": "Mercoledì",
+      "fasciaOraria": "08:00 - 09:00",
+      "classe": "3B",
+      "materia": "Informatica",
+      "aula": "Aula 4",
+      "argomento": "Basi di HTML",
+      "presenze": "24 Presenti"
+    },
+    {
+      "id": "UKyuuYTMfcs",
+      "data": "10/12/2026",
+      "giorno": "Giovedì",
+      "fasciaOraria": "08:00 - 09:00",
+      "classe": "3B",
+      "materia": "Informatica",
+      "aula": "Aula 4",
+      "argomento": "CSS",
+      "presenze": "24 Presenti"
+    },
+    {
+      "id": "_ztW6xkkwV4",
+      "data": "08/12/2026",
+      "giorno": "Martedì",
+      "fasciaOraria": "10:00 - 11:00",
+      "classe": "3B",
+      "materia": "Inglese",
+      "aula": "Aula 4",
+      "argomento": "Present simple",
+      "presenze": "24 Presenti"
     }
   ],
   "valutazioni": [

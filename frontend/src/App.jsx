@@ -1,5 +1,10 @@
-
-import { BrowserRouter, Navigate, Route, Routes, useNavigate } from "react-router-dom";
+import {
+  BrowserRouter,
+  Navigate,
+  Route,
+  Routes,
+  useNavigate,
+} from "react-router-dom";
 import { AuthProvider } from "./auth/AuthContext";
 import { RottaProtetta } from "./auth/RottaProtetta";
 import { IntestazionePagina } from "./components/IntestazionePagina";
@@ -7,6 +12,7 @@ import { GestionaleProvider } from "./context/GestionaleContext";
 import { LayoutGestionale } from "./layouts/LayoutGestionale";
 import Dashboard from "./pages/Dashboard";
 import Pagina404 from "./pages/Pagina404";
+import Studenti from "./pages/Studenti";
 
 // Vista provvisoria per le sezioni pianificate negli step successivi della roadmap
 function SezioneInArrivo({ titolo, descrizione, percorso }) {
@@ -44,16 +50,8 @@ export function App() {
               <Route index element={<Dashboard />} />
               <Route path="dashboard" element={<Navigate to="/" replace />} />
 
-              <Route
-                path="studenti"
-                element={
-                  <SezioneInArrivo
-                    titolo="Studenti"
-                    descrizione="Registro anagrafico, classi, presenze e rendimento"
-                    percorso="/studenti"
-                  />
-                }
-              />
+              <Route path="studenti" element={<Studenti />} />
+
               <Route
                 path="docenti"
                 element={

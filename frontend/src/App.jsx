@@ -16,6 +16,7 @@ import Dashboard from "./pages/Dashboard";
 import Docenti from "./pages/Docenti";
 import Pagina404 from "./pages/Pagina404";
 import Studenti from "./pages/Studenti";
+import VotiPagelle from "./pages/VotiPagelle";
 
 // Vista provvisoria per le sezioni pianificate negli step successivi della roadmap
 function SezioneInArrivo({ titolo, descrizione, percorso }) {
@@ -57,17 +58,8 @@ export function App() {
               <Route path="docenti" element={<Docenti />} />
               <Route path="corsi-materie" element={<CorsiMaterie />} />
               <Route path="calendario-orari" element={<CalendarioOrari />} />
+              <Route path="voti-pagelle" element={<VotiPagelle />} />
 
-              <Route
-                path="voti-pagelle"
-                element={
-                  <SezioneInArrivo
-                    titolo="Voti e Pagelle"
-                    descrizione="Valutazioni scritte e orali, medie e orientamento scrutinio"
-                    percorso="/voti-pagelle"
-                  />
-                }
-              />
               <Route
                 path="comunicazioni"
                 element={

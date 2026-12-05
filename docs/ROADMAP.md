@@ -68,7 +68,7 @@ Piano operativo incrementale (step by step, commit dopo commit) per lo sviluppo 
     - Implementazione di `frontend/src/pages/CalendarioOrari.jsx` (programmazione settimanale delle lezioni, filtri Classe/Aula e inserimento nuova lezione).
     - _Commit:_ `feat(frontend): implementa pagine Corsi e Materie e Calendario Orari`
 
-11. [ ] **Step 11 — Pagine `VotiPagelle.jsx` e `Comunicazioni.jsx`**
+11. [x] **Step 11 — Pagine `VotiPagelle.jsx` e `Comunicazioni.jsx`**
     - Implementazione di `frontend/src/pages/VotiPagelle.jsx` (KPI scrutini/debiti, registro prove scritte/orali/media/esito pagella con inserimento nuova valutazione).
     - Implementazione di `frontend/src/pages/Comunicazioni.jsx` (filtri per tipologia/destinatari, elenco comunicazioni con stato _Letto / Da Leggere_ e pubblicazione nuova circolare).
     - _Commit:_ `feat(frontend): implementa pagine Voti e Pagelle e Comunicazioni`

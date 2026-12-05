@@ -11,6 +11,7 @@ import { IntestazionePagina } from "./components/IntestazionePagina";
 import { GestionaleProvider } from "./context/GestionaleContext";
 import { LayoutGestionale } from "./layouts/LayoutGestionale";
 import CalendarioOrari from "./pages/CalendarioOrari";
+import Comunicazioni from "./pages/Comunicazioni";
 import CorsiMaterie from "./pages/CorsiMaterie";
 import Dashboard from "./pages/Dashboard";
 import Docenti from "./pages/Docenti";
@@ -59,17 +60,8 @@ export function App() {
               <Route path="corsi-materie" element={<CorsiMaterie />} />
               <Route path="calendario-orari" element={<CalendarioOrari />} />
               <Route path="voti-pagelle" element={<VotiPagelle />} />
+              <Route path="comunicazioni" element={<Comunicazioni />} />
 
-              <Route
-                path="comunicazioni"
-                element={
-                  <SezioneInArrivo
-                    titolo="Comunicazioni"
-                    descrizione="Circolari interne, avvisi alle classi e stato di lettura"
-                    percorso="/comunicazioni"
-                  />
-                }
-              />
               <Route
                 path="impostazioni"
                 element={

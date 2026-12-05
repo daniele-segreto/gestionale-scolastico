@@ -50,7 +50,7 @@ Piano operativo incrementale (step by step, commit dopo commit) per lo sviluppo 
 
 ## Fase 3 — Routing e Pagine Funzionali (con CRUD)
 
-7. [ ] **Step 7 — Configurazione React Router e Pagina `Dashboard.jsx`**
+7. [x] **Step 7 — Configurazione React Router e Pagina `Dashboard.jsx`**
     - Collegamento di `AuthProvider`, `GestionaleProvider` e `BrowserRouter` in `frontend/src/App.jsx` con tutte le rotte applicative.
     - Implementazione di `frontend/src/pages/Dashboard.jsx` (4 schede KPI, andamento rendimento medio, prossime scadenze, registro lezioni recenti con filtri e modale _+ Nuova Iscrizione_).
     - _Commit:_ `feat(frontend): configura React Router e implementa pagina Dashboard`

@@ -73,7 +73,7 @@ Piano operativo incrementale (step by step, commit dopo commit) per lo sviluppo 
     - Implementazione di `frontend/src/pages/Comunicazioni.jsx` (filtri per tipologia/destinatari, elenco comunicazioni con stato _Letto / Da Leggere_ e pubblicazione nuova circolare).
     - _Commit:_ `feat(frontend): implementa pagine Voti e Pagelle e Comunicazioni`
 
-12. [ ] **Step 12 — Pagine `Impostazioni.jsx` e `Supporto.jsx`**
+12. [x] **Step 12 — Pagine `Impostazioni.jsx` e `Supporto.jsx`**
     - Implementazione di `frontend/src/pages/Impostazioni.jsx` (form dati istituto e switch funzionalità collegati a `salvaImpostazioni`).
     - Implementazione di `frontend/src/pages/Supporto.jsx` (FAQ, tabella ticket con priorità/stato e apertura nuovo ticket).
     - _Commit:_ `feat(frontend): implementa pagine Impostazioni istituto e Supporto ticket`

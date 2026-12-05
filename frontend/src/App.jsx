@@ -1,3 +1,6 @@
+// src/App.jsx
+// Definizione del routing principale dell'applicazione, dei provider di contesto e delle rotte protette.
+
 import {
   BrowserRouter,
   Navigate,
@@ -15,6 +18,7 @@ import Comunicazioni from "./pages/Comunicazioni";
 import CorsiMaterie from "./pages/CorsiMaterie";
 import Dashboard from "./pages/Dashboard";
 import Docenti from "./pages/Docenti";
+import Impostazioni from "./pages/Impostazioni";
 import Pagina404 from "./pages/Pagina404";
 import Studenti from "./pages/Studenti";
 import VotiPagelle from "./pages/VotiPagelle";
@@ -68,14 +72,11 @@ export function App() {
                   <RottaProtetta
                     ruoliConsentiti={["Amministratore", "Docente"]}
                   >
-                    <SezioneInArrivo
-                      titolo="Impostazioni"
-                      descrizione="Dati dell'istituto e configurazione dei servizi attivi"
-                      percorso="/impostazioni"
-                    />
+                    <Impostazioni />
                   </RottaProtetta>
                 }
               />
+
               <Route
                 path="supporto"
                 element={

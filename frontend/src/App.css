@@ -8,12 +8,44 @@
   width: var(--scuola-sidebar-width);
   min-width: var(--scuola-sidebar-width);
   background-color: var(--scuola-sidebar-bg);
+  color: #f8fafc;
   min-height: 100vh;
+}
+
+.scuola-sidebar .nav-link {
+  color: #cbd5e1;
+}
+
+.scuola-sidebar .nav-link:hover,
+.scuola-sidebar .nav-link:focus {
+  color: #ffffff;
+  background-color: var(--scuola-sidebar-hover);
+}
+
+.scuola-sidebar .nav-link.active {
+  color: #ffffff;
+  background-color: var(--scuola-sidebar-active);
+}
+
+.scuola-sidebar-footer {
+  color: #94a3b8;
 }
 
 .scuola-main-column {
   min-width: 0;
   background-color: var(--scuola-bg-app);
+}
+
+/* Garanzia di leggibilità generale su testi e badge */
+body,
+.table,
+.card,
+.list-group-item {
+  color: var(--scuola-text-main);
+}
+
+.text-muted {
+  color: var(--scuola-text-muted) !important;
 }
 
 @media (max-width: 991.98px) {

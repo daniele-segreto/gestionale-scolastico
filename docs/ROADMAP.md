@@ -25,7 +25,7 @@ Piano operativo incrementale (step by step, commit dopo commit) per lo sviluppo 
 
 ---
 
-## Fase 2 — Stili Base, Autenticazione e Layout Condiviso
+## Fase 2 — Stili Base, Autenticazione e Layout Condiviso (Completata)
 
 4. [x] **Step 4 — Configurazione Bootstrap 5, stili essenziali e cartelle `src/`**
     - Importazione del CSS e del JS di Bootstrap 5 in `frontend/src/main.jsx`.
@@ -52,36 +52,39 @@ Piano operativo incrementale (step by step, commit dopo commit) per lo sviluppo 
 
 7. [x] **Step 7 — Configurazione React Router e Pagina `Dashboard.jsx`**
     - Collegamento di `AuthProvider`, `GestionaleProvider` e `BrowserRouter` in `frontend/src/App.jsx` con tutte le rotte applicative.
-    - Implementazione di `frontend/src/pages/Dashboard.jsx` (4 schede KPI, andamento rendimento medio, prossime scadenze, registro lezioni recenti con filtri e modale _+ Nuova Iscrizione_).
+    - Implementazione di `frontend/src/pages/Dashboard.jsx` (4 schede KPI, lezioni recenti e comunicazioni).
     - _Commit:_ `feat(frontend): configura React Router e implementa pagina Dashboard`
 
-8. [x] **Step 8 — Pagine `Studenti.jsx` e `Docenti.jsx` (CRUD completo)**
-    - Implementazione di `frontend/src/pages/Studenti.jsx` (KPI studenti, ricerca, filtri Classe/Stato, tabella con badge stato, esportazione CSV e CRUD completo).
-    - Implementazione di `frontend/src/pages/Docenti.jsx` (KPI docenti, ricerca, filtri Dipartimento/Stato, tabella docenti, esportazione CSV e CRUD completo).
-    - _Commit:_ `feat(frontend): implementa gestione CRUD per pagine Studenti e Docenti`
+8. [x] **Step 8 — Pagina `Studenti.jsx` e `FormStudente.jsx` (CRUD completo)**
+    - Implementazione di `frontend/src/components/FormStudente.jsx` e `frontend/src/pages/Studenti.jsx` (ricerca, filtri Classe/Stato, tabella con badge stato, scheda dettaglio e CRUD completo).
+    - _Commit:_ `feat(frontend): implementa pagina studenti con ricerca, filtri e CRUD`
 
-9. [ ] **Step 9 — Pagine `CorsiMaterie.jsx` e `CalendarioOrari.jsx`**
-    - Implementazione di `frontend/src/pages/CorsiMaterie.jsx` (KPI corsi/materie, filtri grado/stato, ricerca, tabella materie e docenti responsabili con CRUD).
-    - Implementazione di `frontend/src/pages/CalendarioOrari.jsx` (griglia oraria settimanale Lunedì–Venerdì 08:00–14:00 con blocchi colorati per materia, filtri Classe/Aula e inserimento nuova lezione).
-    - _Commit:_ `feat(frontend): implementa pagine Corsi e Materie e Calendario Orari settimanale`
+9. [x] **Step 9 — Pagina `Docenti.jsx` e `FormDocente.jsx` (CRUD completo)**
+    - Implementazione di `frontend/src/components/FormDocente.jsx` e `frontend/src/pages/Docenti.jsx` (ricerca, filtri Materia/Stato, tabella docenti, scheda dettaglio e CRUD completo).
+    - _Commit:_ `feat(frontend): implementa pagina docenti con ricerca, filtri e CRUD`
 
-10. [ ] **Step 10 — Pagine `VotiPagelle.jsx` e `Comunicazioni.jsx`**
-    - Implementazione di `frontend/src/pages/VotiPagelle.jsx` (KPI scrutini/debiti, distribuzione voti, registro prove scritte/orali/media/esito pagella con inserimento nuova valutazione).
-    - Implementazione di `frontend/src/pages/Comunicazioni.jsx` (tab _Tutte / Circolari / Avvisi_, filtro destinatari, elenco comunicazioni con stato _Letto / Da Leggere_ e pubblicazione nuova circolare).
+10. [ ] **Step 10 — Pagine `CorsiMaterie.jsx` e `CalendarioOrari.jsx`**
+    - Implementazione di `frontend/src/pages/CorsiMaterie.jsx` (filtri, ricerca, tabella materie, ore settimanali e docenti responsabili con CRUD).
+    - Implementazione di `frontend/src/pages/CalendarioOrari.jsx` (programmazione settimanale delle lezioni, filtri Classe/Aula e inserimento nuova lezione).
+    - _Commit:_ `feat(frontend): implementa pagine Corsi e Materie e Calendario Orari`
+
+11. [ ] **Step 11 — Pagine `VotiPagelle.jsx` e `Comunicazioni.jsx`**
+    - Implementazione di `frontend/src/pages/VotiPagelle.jsx` (KPI scrutini/debiti, registro prove scritte/orali/media/esito pagella con inserimento nuova valutazione).
+    - Implementazione di `frontend/src/pages/Comunicazioni.jsx` (filtri per tipologia/destinatari, elenco comunicazioni con stato _Letto / Da Leggere_ e pubblicazione nuova circolare).
     - _Commit:_ `feat(frontend): implementa pagine Voti e Pagelle e Comunicazioni`
 
-11. [ ] **Step 11 — Pagine `Impostazioni.jsx` e `Supporto.jsx`**
-    - Implementazione di `frontend/src/pages/Impostazioni.jsx` (tab _Profilo Istituto / Anno Scolastico / Ruoli e Permessi / Notifiche_, form dati istituto e switch funzionalità collegati a `salvaImpostazioni`).
-    - Implementazione di `frontend/src/pages/Supporto.jsx` (Guide Rapide, FAQ Docenti, Contatta Segreteria, tabella _I Miei Ticket_ con priorità/stato, contatti utili e apertura nuovo ticket).
+12. [ ] **Step 12 — Pagine `Impostazioni.jsx` e `Supporto.jsx`**
+    - Implementazione di `frontend/src/pages/Impostazioni.jsx` (form dati istituto e switch funzionalità collegati a `salvaImpostazioni`).
+    - Implementazione di `frontend/src/pages/Supporto.jsx` (FAQ, tabella ticket con priorità/stato e apertura nuovo ticket).
     - _Commit:_ `feat(frontend): implementa pagine Impostazioni istituto e Supporto ticket`
 
 ---
 
 ## Fase 4 — Rifinitura Finale, Accessibilità e Documentazione
 
-12. [ ] **Step 12 — Accessibilità, Responsive Mobile, Verifica Build e Allineamento `docs/`**
+13. [ ] **Step 13 — Accessibilità, Responsive Mobile, Verifica Build e Allineamento `docs/`**
     - Controllo semantico HTML5, gerarchia titoli, attributi `aria-*`, label associate agli input e contrasti visivi.
-    - Verifica reattività su dispositivi mobili e tablet (sidebar adattiva/offcanvas Bootstrap).
+    - Verifica reattività su dispositivi mobili e tablet.
     - Esecuzione e verifica di `npm run lint` e `npm run build` senza errori o warning.
     - Aggiornamento finale dei file in `docs/` (`ARCHITETTURA.md`, `AVVIO_LOCALE.md`, `ROADMAP.md`).
     - _Commit:_ `chore(frontend): rifinisce accessibilita, responsive mobile e documentazione finale`

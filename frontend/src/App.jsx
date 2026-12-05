@@ -10,7 +10,6 @@ import {
 } from "react-router-dom";
 import { AuthProvider } from "./auth/AuthContext";
 import { RottaProtetta } from "./auth/RottaProtetta";
-import { IntestazionePagina } from "./components/IntestazionePagina";
 import { GestionaleProvider } from "./context/GestionaleContext";
 import { LayoutGestionale } from "./layouts/LayoutGestionale";
 import CalendarioOrari from "./pages/CalendarioOrari";
@@ -21,27 +20,8 @@ import Docenti from "./pages/Docenti";
 import Impostazioni from "./pages/Impostazioni";
 import Pagina404 from "./pages/Pagina404";
 import Studenti from "./pages/Studenti";
+import Supporto from "./pages/Supporto";
 import VotiPagelle from "./pages/VotiPagelle";
-
-// Vista provvisoria per le sezioni pianificate negli step successivi della roadmap
-function SezioneInArrivo({ titolo, descrizione, percorso }) {
-  return (
-    <section aria-label={titolo}>
-      <IntestazionePagina
-        titolo={titolo}
-        sottotitolo={descrizione}
-        breadcrumb={[{ label: "Home", to: "/" }, { label: titolo }]}
-        metaDescrizione={`${titolo} — Modulo del Gestionale Scolastico in fase di completamento.`}
-      />
-      <div className="card border shadow-sm p-4">
-        <p className="text-secondary mb-0">
-          Il modulo per <strong>{titolo}</strong> (<code>{percorso}</code>)
-          verrà implementato nel relativo step della roadmap.
-        </p>
-      </div>
-    </section>
-  );
-}
 
 // Wrapper dedicato alla Pagina404 con navigazione tramite React Router
 function Vista404ConRouter() {
@@ -77,16 +57,7 @@ export function App() {
                 }
               />
 
-              <Route
-                path="supporto"
-                element={
-                  <SezioneInArrivo
-                    titolo="Supporto"
-                    descrizione="Gestione ticket di assistenza tecnica e didattica"
-                    percorso="/supporto"
-                  />
-                }
-              />
+              <Route path="supporto" element={<Supporto />} />
             </Route>
 
             <Route path="*" element={<Vista404ConRouter />} />

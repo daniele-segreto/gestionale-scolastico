@@ -11,6 +11,7 @@ import { IntestazionePagina } from "./components/IntestazionePagina";
 import { GestionaleProvider } from "./context/GestionaleContext";
 import { LayoutGestionale } from "./layouts/LayoutGestionale";
 import Dashboard from "./pages/Dashboard";
+import Docenti from "./pages/Docenti";
 import Pagina404 from "./pages/Pagina404";
 import Studenti from "./pages/Studenti";
 
@@ -51,17 +52,8 @@ export function App() {
               <Route path="dashboard" element={<Navigate to="/" replace />} />
 
               <Route path="studenti" element={<Studenti />} />
+              <Route path="docenti" element={<Docenti />} />
 
-              <Route
-                path="docenti"
-                element={
-                  <SezioneInArrivo
-                    titolo="Docenti"
-                    descrizione="Organico docenti, cattedre, classi assegnate e stato servizio"
-                    percorso="/docenti"
-                  />
-                }
-              />
               <Route
                 path="corsi-materie"
                 element={
